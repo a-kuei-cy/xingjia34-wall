@@ -71,7 +71,6 @@ button{cursor:pointer}
 @keyframes shin{0%,100%{transform:rotate(calc(var(--s) * 8deg))}25%{transform:rotate(calc(var(--s) * 22deg))}50%{transform:rotate(calc(var(--s) * 38deg))}63%{transform:rotate(calc(var(--s) * 95deg))}80%{transform:rotate(calc(var(--s) * 75deg))}}
 @keyframes arm{from{transform:rotate(calc(var(--s) * 42deg))}to{transform:rotate(calc(var(--s) * -52deg))}}
 .title-card{z-index:2}
-@media (prefers-reduced-motion:reduce){.kids{left:auto;right:4%;animation:none}.kid,.kid .rig,.kid .arm{animation:none}}
 .title-card{position:absolute;left:max(16px,env(safe-area-inset-left,0px));top:14px;right:16px;display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
 .lv{flex:none;background:var(--track);color:#fff;font-family:var(--f-8);font-size:12px;padding:10px 10px 8px;border:4px solid var(--ink);line-height:1.4;text-align:center}
 .lv b{display:block;font-size:26px;margin-top:4px}
@@ -245,7 +244,7 @@ body.typing .hand-only,body.typing #hand-btns{display:none}
   .quest li::before{content:"★"}
   .lv{display:none}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@media (prefers-reduced-motion:reduce){*:not(.kids):not(.kids *){animation:none!important}}
 
 /* ================= 興嘉校慶主題：運動會 × 課程博覽會 × 淨零 (overrides) ================= */
 :root{
